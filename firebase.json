@@ -1,2 +1,513 @@
-{"hosting":{"public":"public","ignore":["firebase.json","**/.*"],"cleanUrls":true,
-"headers":[{"source":"**","headers":[{"key":"Cache-Control","value":"public, max-age=3600"}]}]}}
+{
+  "hosting": {
+    "site": "omri",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*"
+    ],
+    "cleanUrls": true,
+    "headers": [
+      {
+        "source": "/download/*.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.93.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.91.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.91.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.90.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.90.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.89.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.89.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.88.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.88.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.87.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.87.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.85.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.85.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.84.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.84.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.82.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.82.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.81.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.81.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.80.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.80.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.79.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.79.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.78.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.78.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.77.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.77.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.76.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.76.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.75.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.75.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.74.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.74.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.73.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.73.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.72.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.72.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/download/omri-1.28.70.apk.bin",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          },
+          {
+            "key": "Content-Disposition",
+            "value": "attachment; filename=\"omri-1.28.70.apk\""
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/sw.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/app.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/manifest.webmanifest",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=600"
+          }
+        ]
+      },
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "/audio/adhan/*.mp3",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "audio/mpeg"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          },
+          {
+            "key": "Access-Control-Allow-Origin",
+            "value": "*"
+          }
+        ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/download/omri-1.28.93.apk",
+        "destination": "/download/omri-1.28.93.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-latest.apk",
+        "destination": "/download/omri-1.28.93.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.91.apk",
+        "destination": "/download/omri-1.28.91.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.90.apk",
+        "destination": "/download/omri-1.28.90.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.89.apk",
+        "destination": "/download/omri-1.28.89.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.88.apk",
+        "destination": "/download/omri-1.28.88.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.87.apk",
+        "destination": "/download/omri-1.28.87.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.85.apk",
+        "destination": "/download/omri-1.28.85.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.84.apk",
+        "destination": "/download/omri-1.28.84.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.82.apk",
+        "destination": "/download/omri-1.28.82.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.81.apk",
+        "destination": "/download/omri-1.28.81.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.80.apk",
+        "destination": "/download/omri-1.28.80.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.79.apk",
+        "destination": "/download/omri-1.28.79.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.78.apk",
+        "destination": "/download/omri-1.28.78.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.77.apk",
+        "destination": "/download/omri-1.28.77.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.76.apk",
+        "destination": "/download/omri-1.28.76.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.75.apk",
+        "destination": "/download/omri-1.28.75.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.74.apk",
+        "destination": "/download/omri-1.28.74.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.73.apk",
+        "destination": "/download/omri-1.28.73.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.72.apk",
+        "destination": "/download/omri-1.28.72.apk.bin",
+        "type": 302
+      },
+      {
+        "source": "/download/omri-1.28.70.apk",
+        "destination": "/download/omri-1.28.70.apk.bin",
+        "type": 302
+      }
+    ]
+  }
+}

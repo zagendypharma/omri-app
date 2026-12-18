@@ -3,64 +3,341 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>عمري بواسطة دكتور جندي — تطبيق إدارة الوقت والأذان والأذكار والقرآن</title>
-<meta name="description" content="تطبيق «عمري» لأندرويد: تتبّع وقت الشاشة وحدود تنبيه للتطبيقات، مهام يومية، مواقيت صلاة وأذان بالطريقة المصرية، أذكار وأدعية ورقية شرعية بمصادرها، ومصحف يعمل دون إنترنت. مجاني، وبياناتك على هاتفك فقط.">
+<title>عُمري — وقت الشاشة والأذان والأذكار والقرآن</title>
+<meta name="description" content="تطبيق «عمري» لأندرويد 1.27.1 — تحميل مباشر: وقت الشاشة وحدود للتطبيقات، مهام، مواقيت صلاة وأذان، أذكار وأدعية ورقية بمصادرها، قرآن كامل بالرسم العثماني والتفسير والتلاوة، وختمة. مجاني، يعمل دون إنترنت، وبياناتك على جهازك فقط.">
 <link rel="canonical" href="https://omri.web.app/">
-<link rel="icon" href="/icon.png">
+<link rel="icon" sizes="32x32" href="/app/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#0C332F">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
-<meta property="og:title" content="عمري بواسطة دكتور جندي">
+<meta property="og:title" content="عُمري">
 <meta property="og:description" content="عن عمره فيما أفناه — وقتك، صلاتك، أذكارك، وقرآنك في تطبيق واحد مجاني يعمل دون إنترنت.">
-<meta property="og:image" content="https://omri.web.app/icon.png">
+<meta property="og:image" content="https://omri.web.app/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="عُمري — وقتك، صلاتك، أذكارك، قرآنك">
+<meta property="og:site_name" content="عمري">
 <meta property="og:url" content="https://omri.web.app/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="عُمري">
+<meta name="twitter:description" content="عن عمره فيما أفناه — وقتك، صلاتك، أذكارك، وقرآنك في تطبيق واحد مجاني يعمل دون إنترنت.">
+<meta name="twitter:image" content="https://omri.web.app/og.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"عمري بواسطة دكتور جندي","alternateName":"Omri","operatingSystem":"Android 7+","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"author":{"@type":"Person","name":"دكتور عبد الرحمن نبيل الجندي"},"inLanguage":["ar","en"],"url":"https://omri.web.app/"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"عُمري بواسطة دكتور جندي","alternateName":"Omri","operatingSystem":"Android 7+","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"},"author":{"@type":"Person","name":"دكتور عبد الرحمن نبيل الجندي"},"inLanguage":["ar"],"url":"https://omri.web.app/","downloadUrl":"https://omri.web.app/download/omri-1.28.93.apk"}
 </script>
+<link rel="preload" href="/app/fonts/aref-ruqaa-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Cairo,system-ui,sans-serif;background:#F6F7F5;color:#1c2420;line-height:1.9}
-.wrap{max-width:880px;margin:auto;padding:24px 18px 48px}
-header{text-align:center;padding:36px 0 8px}header img{width:112px;height:112px;border-radius:26px}
-h1{font-size:2.2rem;margin:.4em 0 .1em;font-weight:900}.hadith{color:#1B6B46;font-weight:700;font-size:1.15rem}
-.lead{font-size:1.15rem;max-width:640px;margin:14px auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:28px 0}
-.card{background:#fff;border:1px solid #E3E7E2;border-radius:18px;padding:18px}
-.card h2{font-size:1.15rem;margin:.1em 0;color:#1B6B46}
-.btn{display:inline-block;background:#1B6B46;color:#fff;text-decoration:none;font-weight:700;
-padding:12px 30px;border-radius:14px;font-size:1.1rem}
-.note{color:#5a665f;font-size:.95rem}
-footer{text-align:center;margin-top:36px;color:#5a665f}
-a{color:#1B6B46}
+*{box-sizing:border-box}
+@font-face{font-family:'Aref Ruqaa';src:url('/app/fonts/aref-ruqaa-bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+body{margin:0;font-family:Cairo,system-ui,sans-serif;background:#F5F4EE;color:#0C1F1C;line-height:1.9}
+.wrap{max-width:760px;margin:auto;padding:20px 14px 44px}
+header{text-align:center;padding:22px 0 4px}
+header img{width:96px;height:96px;border-radius:24px;box-shadow:0 10px 30px rgba(9,40,37,.22)}
+h1{font-size:1.95rem;margin:.4em 0 .1em;font-weight:900;color:#0C332F;line-height:1.25}
+h1 .mark{color:#242424;font-family:'Aref Ruqaa',Cairo,serif;font-weight:700;font-size:3rem;line-height:1.1;display:inline-block;padding:.04em 0 .1em}
+.hadith{color:#8C6420;font-weight:700;font-size:1.05rem;margin:.2em 0 0;line-height:1.9}
+.lead{font-size:1.06rem;max-width:620px;margin:12px auto;color:#22322E}
+.cta{margin:18px 0 6px;display:flex;flex-direction:column;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#146F60;color:#fff;text-decoration:none;
+font-weight:800;padding:14px 26px;border-radius:14px;font-size:1.06rem;min-height:48px;
+box-shadow:0 6px 18px rgba(20,111,96,.22);width:100%;max-width:420px}
+.btn.sec{background:#fff;color:#0F413D;border:1.5px solid #C9D8D1;box-shadow:none}
+.btn small{font-weight:700;opacity:.9;font-size:.85em}
+.note{color:#5C6B64;font-size:.9rem;max-width:460px;margin:0 auto}
+.hash{font-size:.72rem;color:#7A857E;word-break:break-all;max-width:460px;margin:2px auto 0;font-family:ui-monospace,monospace;direction:ltr}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:26px 0 8px}
+.card{background:#fff;border:1px solid #E3E4DA;border-radius:18px;padding:16px;
+box-shadow:0 1px 2px rgba(9,40,37,.04),0 10px 26px rgba(9,40,37,.05)}
+.card h2{font-size:1.06rem;margin:.1em 0 .25em;color:#146F60}
+.card p{margin:0;font-size:.95rem;color:#22322E}
+.badge{display:inline-block;background:#E4F0EA;color:#0F5A4C;font-weight:800;font-size:.8rem;border-radius:100px;padding:3px 10px;margin-bottom:6px}
+footer{text-align:center;margin-top:30px;color:#5C6B64;font-size:.92rem}
+a{color:#146F60}
+.webnote{background:#FAF1DC;border:1px solid #EADFC2;color:#6B4E12;border-radius:14px;padding:10px 12px;font-size:.9rem;max-width:460px;margin:8px auto 0}
+
+/* ===== دليل عمري المصوّر — كبير وواضح لكبار السن ===== */
+.guide{margin:30px 0 10px;background:#fff;border:1px solid #E3E4DA;border-radius:22px;
+  padding:24px 18px 20px;box-shadow:0 1px 2px rgba(9,40,37,.04),0 10px 26px rgba(9,40,37,.05)}
+.guide-head{text-align:center;margin-bottom:8px}
+.gtag{display:inline-block;background:#FAF1DC;color:#7A5518;font-weight:900;font-size:1rem;
+  border-radius:100px;padding:6px 18px;border:1px solid #EADFC2}
+.guide h2{font-size:1.7rem;line-height:1.4;margin:.5em 0 .3em;color:#0C332F;font-weight:900}
+.gsub{font-size:1.12rem;color:#3D4A45;line-height:1.9;margin:0 auto;max-width:600px}
+.gpart{margin-top:26px;padding-top:22px;border-top:2px solid #F0EDE3}
+.gpart:first-of-type{border-top:0}
+.gph{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.gnum{flex:0 0 auto;width:48px;height:48px;border-radius:50%;background:#146F60;color:#fff;
+  font-size:1.5rem;font-weight:900;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 14px rgba(20,111,96,.28)}
+.gph h3{font-size:1.45rem;margin:0;color:#0C332F;font-weight:900;line-height:1.35}
+.gsteps{list-style:none;margin:0;padding:0}
+.gsteps li{display:flex;gap:12px;align-items:flex-start;font-size:1.15rem;line-height:1.85;
+  color:#1C2420;padding:10px 0;border-bottom:1px dashed #EDEAE0}
+.gsteps li:last-child{border-bottom:0}
+.gsteps .sn{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#FAF1DC;color:#7A5518;
+  font-weight:900;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.gsteps b{color:#0C332F}
+.gnote{margin-top:14px;background:#F7F9F7;border:1px solid #E3E4DA;border-radius:16px;
+  padding:14px 16px;font-size:1.08rem;line-height:1.9;color:#22322E;
+  overflow-wrap:anywhere;word-break:break-word;max-width:100%}
+.qfig{margin:16px auto 6px;max-width:260px;text-align:center}
+.qfig img{width:100%;height:auto;border-radius:20px;display:block;box-shadow:0 6px 20px rgba(15,65,61,.18)}
+.qfig figcaption{margin-top:8px;font-size:.98rem;line-height:1.7;color:#22322E}
+.qfig figcaption.en{font-size:.92rem;color:#4A5A55}
+.wnote{margin-top:10px;background:#FCF8EE;border:1px dashed #D9C79A;border-radius:14px;padding:11px 14px;font-size:.95rem;line-height:1.75;color:#5A4A2C}
+.wnote p{margin:0}
+.wnote p+p{margin-top:8px;color:#6B5C3C}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;direction:ltr;display:inline-block;
+  background:#EEF3F1;border-radius:8px;padding:1px 8px;font-size:.95em;color:#0F413D}
+.gsub2{font-size:1.1rem;color:#3D4A45;line-height:1.85;margin:0 0 14px}
+.gbtns{display:grid;gap:10px}
+.gbtn{display:flex;align-items:center;gap:14px;background:#FDFDFB;border:1px solid #ECEAE1;
+  border-radius:16px;padding:12px 14px;min-height:76px}
+.gi{flex:0 0 auto;width:60px;height:60px;border-radius:50%;object-fit:contain;filter:drop-shadow(0 2px 5px rgba(12,51,47,.18))}
+.gc{flex:0 0 auto;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 34% 26%,rgba(255,255,255,.5) 0%,rgba(255,255,255,.12) 38%,rgba(255,255,255,0) 62%),var(--c);
+  box-shadow:0 6px 14px rgba(9,40,37,.18),inset 0 -3px 8px rgba(0,0,0,.14),inset 0 2px 6px rgba(255,255,255,.35)}
+.gc svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.gt b{display:block;font-size:1.2rem;font-weight:900;color:#0C332F;line-height:1.4}
+.gt span{display:block;font-size:1.05rem;color:#3D4A45;line-height:1.75;margin-top:2px}
+.gfoot{margin:16px 0 0;font-size:1.05rem;color:#5C6B64;line-height:1.85;text-align:center}
+@media (min-width:720px){
+  .gbtns{grid-template-columns:1fr 1fr}
+  .guide h2{font-size:2rem}
+}
+.note .ver{font-weight:700;color:#A87724}
+.note .ver:not(:empty)::before{content:" · ";color:#8A7B55}
+.note .rel{display:block;margin-top:2px;font-weight:700;color:#A87724;white-space:nowrap}
 </style>
+<script>/* سطر الإعدادات الوحيد: التبديل بين المنشور والجديد بيحصل من هنا بس.
+   apk:  رابط التحميل المباشر (فاضي = GitHub latest)
+   size: حجم الملف المكتوب تحت الزرار
+   version: نص الإصدار الظاهر (فاضي = مفيش رقم ظاهر)
+   released: لحظة رفع النسخة بالتوقيت العالمي ISO (مثال 2026-12-16T21:33:00Z) — بيتكتب هنا مرة واحدة وقت كل إصدار، والعرض بيتحول لتوقيت القاهرة أوتوماتيك
+   cards: pub | new */
+window.OMRI={icon:"/app/icons/icon-192.png",version:"1.28.93",released:"2026-12-18T10:58:52Z",cards:"new",apk:"/download/omri-1.28.93.apk",size:"9.70 ميجا"};</script>
 </head>
 <body>
 <div class="wrap">
 <header>
-<img src="/icon.png" alt="أيقونة تطبيق عمري">
-<h1>عمري بواسطة دكتور جندي</h1>
+<img data-omri-icon src="/app/icons/icon-192.png" alt="أيقونة تطبيق عمري" width="96" height="96">
+<h1><span class="mark">عُمري</span></h1>
 <p class="hadith">«لا تزول قدما عبد يوم القيامة حتى يُسأل عن عمره فيما أفناه»</p>
 <p class="lead">تطبيق أندرويد مجاني يجمع وقتك وصلاتك وأذكارك وقرآنك في مكان واحد،
 ويعمل دون إنترنت، وبياناتك تبقى على هاتفك فقط — لا حساب ولا تتبّع ولا إعلانات.</p>
-<!-- TODO: رابط التحميل يُفعَّل بعد اعتماد الدكتور للنسخة المنشورة -->
-<p><a class="btn" href="#download">تحميل التطبيق</a></p>
-<p class="note" id="download">النسخة الحالية قيد المراجعة والإصلاح قبل النشر العام.</p>
+
+<div class="cta">
+<a class="btn" id="dlBtn" href="/download/omri-1.28.93.apk" rel="noopener">
+حمّل تطبيق أندرويد</a>
+<p class="note">حجم التطبيق <span data-omri-size>9.36 ميجا</span><span class="ver" data-omri-version></span><time class="rel" data-omri-released></time></p>
+
+<a class="btn sec" href="/app">افتح عمري على الويب ›</a>
+<p class="webnote">نفس التطبيق في المتصفح بلا تثبيت، ويعمل بلا إنترنت بعد أول زيارة.
+وقياس وقت الشاشة وحدود التطبيقات وتنبيهات النظام في نسخة أندرويد فقط.</p>
+</div>
 </header>
 
+<!-- ================= دليل عمري المصوّر ================= -->
+<section class="guide" id="guide" aria-labelledby="guideTitle">
+  <div class="guide-head">
+    <span class="gtag">دليل عمري</span>
+    <h2 id="guideTitle">دليل عمري — التثبيت والاستخدام وكل زرار</h2>
+    <p class="gsub">مكتوب بخط كبير وواضح. ثلاثة أقسام: تثبّت التطبيق، تعرف تستخدم الموقع، وتعرف كل زرار بيعمل إيه.</p>
+  </div>
+
+  <!-- 1 -->
+  <div class="gpart">
+    <div class="gph"><span class="gnum">1</span><h3>إزاي تثبّت عمري</h3></div>
+    <ol class="gsteps">
+      <li><span class="sn">1</span><div><b>اضغط الزرار الأخضر</b> اللي فوق «حمّل تطبيق أندرويد». هينزل ملف التطبيق على جهازك.</div></li>
+      <li><span class="sn">2</span><div><b>افتح الملف اللي نزل</b> من شريط التنزيلات أو من مدير الملفات، واضغط عليه.</div></li>
+      <li><span class="sn">3</span><div><b>اختار «تثبيت».</b> لو ظهرت رسالة إن التطبيق من مصدر غير معروف، اختار «السماح» أو «تثبيت على أي حال» — ده طبيعي لأن التطبيق مش على جوجل بلاي.</div></li>
+      <li><span class="sn">4</span><div><b>افتح عمري</b> من شاشة تطبيقاتك، وهتلاقي أيقونته اسمها «عمري».</div></li>
+    </ol>
+    <div class="gnote">
+      <b>أو ثبّت الموقع نفسه بدل التطبيق:</b> افتح <span class="mono">omri.web.app</span> في كروم على الأندرويد، واضغط الشريط اللي مكتوب عليه «ثبّت عمري على شاشتك». على الآيفون: افتح الرابط في سفاري، اضغط زرار المشاركة، واختار «إضافة إلى الشاشة الرئيسية».
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="gpart">
+    <div class="gph"><span class="gnum">2</span><h3>إزاي تستخدم الموقع</h3></div>
+    <ol class="gsteps">
+      <li><span class="sn">1</span><div><b>افتح <span class="mono">omri.web.app</span></b> من أي متصفح، على الموبايل أو الكمبيوتر. مفيش تسجيل ولا حساب.</div></li>
+      <li><span class="sn">2</span><div><b>الرئيسية فيها كل حاجة:</b> آية اليوم، وتحتها التاريخ الهجري، وتحتها الصلاة القادمة ومواقيت الخمس صلوات.</div></li>
+      <li><span class="sn">3</span><div><b>تحت الصلاة 18 زرار بأيقونات.</b> اضغط أي زرار يفتح صفحته على طول، وترجع بزر الرجوع في المتصفح.</div></li>
+      <li><span class="sn">4</span><div><b>الشريط اللي تحت</b> فيه خمس صفحات أساسية: اليوم، الوقت، الرئيسية، القرآن، المهام.</div></li>
+      <li><span class="sn">5</span><div><b>بعد أول زيارة الموقع يشتغل من غير إنترنت.</b> بياناتك وصلواتك وأذكارك محفوظة على جهازك بس.</div></li>
+    </ol>
+  </div>
+
+  <!-- 3 -->
+  <div class="gpart">
+    <div class="gph"><span class="gnum">3</span><h3>كل زرار في الرئيسية وهدفه</h3></div>
+    <p class="gsub2">الرئيسية فيها 18 زرار بأيقونات، بترتيب ثابت. ده اللي بيفتحه كل زرار:</p>
+    <div class="gbtns">
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_adhan.png" alt="" width="60" height="60"><div class="gt"><b>الأذان</b><span>مواقيت الصلوات الخمس، والمكان، وطريقة الحساب.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_mushaf.png" alt="" width="60" height="60"><div class="gt"><b>مصحف</b><span>تقرأ القرآن كامل، وتسمع التلاوة، وتكبّر الخط.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_adhkar.png" alt="" width="60" height="60"><div class="gt"><b>أذكار</b><span>أذكار الصباح والمساء وبعد الصلاة، وأدعية ورقية واستغفار.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_tasbih.png" alt="" width="60" height="60"><div class="gt"><b>سبحة</b><span>تسبيح بعدّاد بيحفظ العدد.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_qibla.png" alt="" width="60" height="60"><div class="gt"><b>قبلة</b><span>اتجاه القبلة من مكانك.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_listen.png" alt="" width="60" height="60"><div class="gt"><b>استماع</b><span>تسمع التلاوة بصوت القارئ اللي تختاره.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_tasks.png" alt="" width="60" height="60"><div class="gt"><b>المهام</b><span>تكتب مهامك، وتعلّم على اللي خلص منها.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_day24.png" alt="" width="60" height="60"><div class="gt"><b>٢٤ ساعة</b><span>شريط يومك كامل: صلواتك، وردك، أذكارك، ومهامك.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_event.png" alt="" width="60" height="60"><div class="gt"><b>إضافة حدث</b><span>تفتح شريط اليوم على طول بزرار إضافة موعد على الساعة اللي جاية.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_time.png" alt="" width="60" height="60"><div class="gt"><b>الوقت</b><span>الوقت الحالي والتاريخ، وتحته شريط اليوم.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_tajweed.png" alt="" width="60" height="60"><div class="gt"><b>تجويد</b><span>تفتح المصحف وبيشغّل تلوين أحكام التجويد.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_tafsir.png" alt="" width="60" height="60"><div class="gt"><b>تفسير</b><span>تفتح المصحف على آخر موضع قرأت فيه، وتقرأ التفسير منه.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_dashboard.png" alt="" width="60" height="60"><div class="gt"><b>داشبورد</b><span>«عمرك اليوم»: صلواتك وأذكارك ووِردك وميزان وقتك.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_fontsize.png" alt="" width="60" height="60"><div class="gt"><b>حجم الخط والأيقونات</b><span>تكبّر الخط والأيقونات، وتظبط إعداداتك.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/g_book.webp" alt="" width="60" height="60"><div class="gt"><b>ما لا يسع المسلم جهله</b><span>أساسيات لازم يعرفها كل مسلم: العقيدة والطهارة والصلاة.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/g_gear.webp" alt="" width="60" height="60"><div class="gt"><b>أدوات المسلم</b><span>حاسبة الزكاة، أسماء الله الحسنى، أمثلة التجويد، خطوات الإحرام، وبحث شامل.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/home/home_tafsir.png" alt="" width="60" height="60"><div class="gt"><b>كتب الحديث</b><span>كتب الحديث الستة كحزم تُنزَّل وتعمل بدون إنترنت، مع البحث والدرجة.</span></div></div>
+      <div class="gbtn"><img class="gi" src="/app/icons/g_checklist.webp" alt="" width="60" height="60"><div class="gt"><b>ترجمات القرآن</b><span>ترجمات معاني القرآن بلغات كثيرة، كما هي مع المصدر والإصدار.</span></div></div>
+    </div>
+    <figure class="qfig">
+      <picture>
+        <source srcset="/img/qibla-compass.webp" type="image/webp">
+        <img src="/img/qibla-compass.jpg" alt="بوصلة القبلة في عمري: الكعبة في المنتصف، والإبرة لأعلى متطابقة مع العلامة الذهبية" width="800" height="800" loading="lazy">
+      </picture>
+      <figcaption>بوصلة القبلة في «ركن المسلم» — الكعبة في المنتصف، والإبرة فوق متطابقة مع العلامة الذهبية لما تكون في الاتجاه الصح.</figcaption>
+      <figcaption class="en" lang="en" dir="ltr">The qibla compass in Omri’s Muslim Corner (ركن المسلم): the Kaaba in the centre, and the needle up aligned with the gold mark when you are facing the right way.</figcaption>
+    </figure>
+    <p class="gfoot">ترتيب الأزرار ثابت، لكن عدد الأعمدة بيتغيّر مع عرض الشاشة: 3 أعمدة على الموبايل، 4 على تابلت 7 بوصة، و5 على 10 بوصة. وكل زرار بيفتح صفحته على طول — مفيش زرار جوه زرار.</p>
+  </div>
+</section>
+
+<section class="guide rel" id="release" aria-labelledby="relTitle">
+  <div class="guide-head">
+    <span class="gtag">جديد</span>
+    <h2 id="relTitle">ما الجديد في إصدار 1.28.93</h2>
+    <p class="gsub">التطبيق اللي بتنزّله من هنا هو ده بالظبط، موقّع بمفتاح عمري الرسمي.</p>
+  </div>
+  <ol class="gsteps">
+    <li><span class="sn">1</span><div>🔧 إصلاحات فحص المحاكي: خدمة الصوت ما بتعلّقش، وصوت القرآن يفشل بسرعة برسالة واضحة بدل تحميل لا نهائي، ومفيش عدّاد صلاة سالب قبل اختيار الموقع، ومؤشرات قاعدة البيانات بتتقفل، وتلميح البداية والعدادات ما بتتقصش ولا تنعكس</div></li>
+    <li><span class="sn">2</span><div>📖 إصلاح شاشة الاستماع للقرآن: الستة أزرار في صف واحد فوق، والمشغّل مضغوط تحت، وشلنا زراري الصفحة السابقة والتالية، والآيات ظاهرة كاملة، وكلمة «يعمل» في زر التجويد ما بقتش مقصوصة</div></li>
+  </ol>
+  <div class="gnote" lang="en" dir="ltr">
+    🔧 Emulator audit fixes: media service no longer hangs, Quran audio fails fast with a clear message instead of loading forever, no negative prayer countdown before location, database cursors closed, splash hint and counters no longer clipped or reversed<br>
+    📖 Quran listening view fixed: six controls in one top row, compact bottom player, no prev/next page buttons, ayahs fully visible, tajweed label no longer clipped
+  </div>
+  <div class="wnote" role="note">
+    <p><strong>ملاحظة من الموقع (مش بند من التطبيق):</strong> تصنيفات الأذكار السريعة اتعاد ترتيبها في 1.28.84، والترتيب الجديد هو اللي ظاهر دلوقتي — لو بتدوّر على تصنيف في مكانه القديم، مكانه اتغيّر.</p>
+    <p lang="en" dir="ltr"><strong>Website note (not an app changelog entry):</strong> the adhkar quick categories were reordered in 1.28.84, and the new order is what you see now. If you look for a category where it used to be, it has moved.</p>
+  </div>
+</section>
+
+
+
 <section class="grid">
-<div class="card"><h2>وقت الشاشة</h2><p>اعرف أين يذهب يومك: وقت كل تطبيق، سجلّ بالشهر واليوم، وحدود يومية تنبّهك ولا تحظرك أبدًا.</p></div>
-<div class="card"><h2>المهام</h2><p>مهام بتصنيفات ملوّنة وأوقات بداية ونهاية، وحدّ يومي ووقت لإنهاء اليوم.</p></div>
-<div class="card"><h2>الأذان ومواقيت الصلاة</h2><p>مواقيت تُحسب على هاتفك، والافتراضي الهيئة المصرية العامة للمساحة، مع تنبيه صوتي لكل صلاة ومناسبات إسلامية.</p></div>
-<div class="card"><h2>ركن المسلم</h2><p>أذكار الصباح والمساء وبعد الصلاة، الأدعية، الرقية الشرعية — بالنص الأصيل ومصدره تحت كل ذكر.</p></div>
-<div class="card"><h2>القرآن الكريم</h2><p>مصحف كامل يعمل دون إنترنت، بتلاوة صوتية وتكرار للآيات لمن يريد الحفظ والمراجعة.</p></div>
-<div class="card"><h2>خصوصيتك أولًا</h2><p>كل بياناتك على جهازك. النسخ الاحتياطي ملف واحد تحفظه حيث تشاء، ولا شيء يُرفع لأي خادم.</p></div>
+<div class="card"><span class="badge">أندرويد</span><h2>وقت الشاشة والحدود</h2><p>اعرف أين يذهب يومك: وقت كل تطبيق، شريط يومك على 24 ساعة، وحد يومي لكل تطبيق ينبّهك عند 80% وعند 100% — تنبيه فقط، لا يغلق التطبيق.</p></div>
+<div class="card"><h2>مواقيت الصلاة والأذان</h2><p><span data-pub="مواقيت تُحسب على هاتفك بالطريقة والموقع اللذين تختارهما (الافتراضي الهيئة المصرية العامة للمساحة)، مع تنبيه صوتي لكل صلاة." data-new="مواقيت تُحسب على هاتفك بالطريقة والموقع اللي تختارهم (الافتراضي الهيئة المصرية العامة للمساحة)، 21 طريقة حساب ومذهب للعصر وضبط بالدقيقة، وتنبيه صوتي لكل صلاة مع تنبيه قبل الأذان وإعدادات مستقلة لكل صلاة.">مواقيت تُحسب على هاتفك بالطريقة والموقع اللذين تختارهما (الافتراضي الهيئة المصرية العامة للمساحة)، مع تنبيه صوتي لكل صلاة.</span></p></div>
+<div class="card"><h2>القرآن والتلاوة</h2><p><span data-pub="المصحف كاملًا بالرسم العثماني من تنزيل، مع التفسير الميسر والمختصر، تلوين التجويد، تكبير الخط، ملاحظات على الآيات، وتلاوة 13 قارئًا." data-new="المصحف كاملًا بالرسم العثماني من تنزيل، مع التفسير الميسر والمختصر، تلوين التجويد، تكبير الخط، ملاحظات على الآيات، بحث داخل المصحف بسجل لما بحثت فيه، مشاركة الآية كصورة، وتلاوة 13 قارئًا مع تمرير تلقائي بسرعات.">المصحف كاملًا بالرسم العثماني من تنزيل، مع التفسير الميسر والمختصر، تلوين التجويد، تكبير الخط، ملاحظات على الآيات، وتلاوة 13 قارئًا.</span></p></div>
+<div class="card"><h2>الختمة</h2><p>متابعة ختمتك صفحة بصفحة: 604 صفحة، 30 جزءًا، خريطة أجزاء، نسبة الإنجاز، وإهداء الثواب.</p></div>
+<div class="card"><h2>الأذكار والأدعية والرقية</h2><p>أذكار الصباح والمساء وبعد الصلاة، أدعية من القرآن والسنة، والرقية الشرعية — بالنص الأصيل ومصدره تحت كل ذكر، بعدّادات يومية.</p></div>
+<div class="card"><h2>ركن المسلم</h2><p><span data-pub="السبحة، القبلة، المناسبات الهجرية، وعمل اليوم والليلة: ما هو مطلوب في ساعتك الآن من الأذكار." data-new="السبحة، القبلة، المناسبات الهجرية، وعمل اليوم والليلة: ما هو مطلوب في ساعتك الآن من الأذكار، مع اقتراح وِرد يومي.">السبحة، القبلة، المناسبات الهجرية، وعمل اليوم والليلة: ما هو مطلوب في ساعتك الآن من الأذكار.</span></p></div>
+<div class="card"><h2>المهام</h2><p>مهام بتصنيفات ملوّنة وأوقات بداية ونهاية، تُعرض على شريط يومك بين مواقيت الصلاة.</p></div>
+<div class="card"><h2>عمرك اليوم</h2><p>ملخّص يومك: صلواتك وأذكارك ووِردك ومهامك، وميزان وقتك بين عبادة وإنتاجية وتواصل وترفيه.</p></div>
+<div class="card"><h2>خصوصيتك أولًا</h2><p>كل بياناتك على جهازك. <span data-pub="النسخة الاحتياطية ملف واحد تحفظه حيث تشاء،" data-new="النسخة الاحتياطية ملف واحد تحفظه حيث تشاء وتستعيده منه،">النسخة الاحتياطية ملف واحد تحفظه حيث تشاء،</span> ولا شيء يُرفع لأي خادم — لا حساب ولا إعلانات ولا تتبّع.</p></div>
 </section>
 
 <footer>
 <p>تم التصميم بواسطة دكتور عبد الرحمن نبيل الجندي، خالص شكري وتقديري، الرجاء الدعاء</p>
-<p><a href="/privacy.html">سياسة الخصوصية</a></p>
+<p><a href="/app">التطبيق على الويب</a> · <a href="/privacy.html">سياسة الخصوصية</a></p>
 </footer>
 </div>
+
+<script>
+(function(){
+  var btn = document.getElementById('dlBtn');
+  if (!btn) return;
+  var API = 'https://api.github.com/repos/zagendypharma/omri-app/releases/latest';
+  var FALLBACK = 'https://github.com/zagendypharma/omri-app/releases/latest';
+  var label = btn.textContent.trim(), busy = false;
+
+  btn.addEventListener('click', function (e) {
+    e.preventDefault();
+    if (busy) return;
+    if (window.OMRI && window.OMRI.apk) { location.href = window.OMRI.apk; return; }
+    busy = true;
+    btn.textContent = 'بنجهّز الملف…';
+    btn.setAttribute('aria-busy', 'true');
+
+    var done = function (url) {
+      location.href = url;
+      setTimeout(function () {
+        btn.textContent = label;
+        btn.removeAttribute('aria-busy');
+        busy = false;
+      }, 2500);
+    };
+
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 7000) : null;
+
+    fetch(API, { headers: { 'Accept': 'application/vnd.github+json' }, signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); })
+      .then(function (j) {
+        var assets = (j && j.assets) || [];
+        for (var i = 0; i < assets.length; i++) {
+          if (/\.apk$/i.test(assets[i].name || '') && assets[i].browser_download_url) {
+            return done(assets[i].browser_download_url);
+          }
+        }
+        throw new Error('no-apk');
+      })
+      .catch(function () { done(FALLBACK); })
+      .then(function () { if (timer) clearTimeout(timer); });
+  });
+})();
+</script>
+<script>
+(function(){
+  var C = window.OMRI || {};
+  document.querySelectorAll('[data-omri-icon]').forEach(function(el){ if (C.icon) el.src = C.icon; });
+  document.querySelectorAll('[data-omri-version]').forEach(function(el){ el.textContent = C.version || ''; });
+  document.querySelectorAll('[data-omri-size]').forEach(function(el){ if (C.size) el.textContent = C.size; });
+  var AR_MONTHS=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  function arDigits(n){ return String(n).replace(/\d/g, function(c){ return '٠١٢٣٤٥٦٧٨٩'[+c]; }); }
+  function pad(n){ return (n<10?'0':'')+n; }
+  /* العرض دايماً بتوقيت القاهرة، والقيمة محفوظة UTC، فالتاريخ والوقت ما يقدروش يختلفو عن وقت النشر. */
+  function cairoParts(iso){
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return null;
+    try {
+      var df = new Intl.DateTimeFormat('ar-EG', {timeZone:'Africa/Cairo', day:'numeric', month:'long', year:'numeric'});
+      var tf = new Intl.DateTimeFormat('ar-EG', {timeZone:'Africa/Cairo', hour:'numeric', minute:'2-digit', hour12:true});
+      var tp = tf.formatToParts(d), h='', mi='', ap='';
+      tp.forEach(function(x){ if (x.type==='hour') h=x.value; else if (x.type==='minute') mi=x.value; else if (x.type==='dayPeriod') ap=x.value; });
+      var period = /^م/.test(ap) ? 'مساءً' : (/^ص/.test(ap) ? 'صباحًا' : '');
+      return {date: df.format(d), time: h+':'+mi+(period?' '+period:'')};
+    } catch (e) {
+      /* متصفح قديم: نفس الحساب يدويًا على توقيت القاهرة (UTC+2 شتاءً، +3 صيفًا) */
+      var c = new Date(d.getTime() + (d.getUTCMonth()>=3 && d.getUTCMonth()<=9 ? 3 : 2)*3600000);
+      return {date: arDigits(c.getUTCDate())+' '+AR_MONTHS[c.getUTCMonth()]+' '+arDigits(c.getUTCFullYear()),
+              time: arDigits(c.getUTCHours())+':'+arDigits(pad(c.getUTCMinutes()))+(c.getUTCHours()>=12?' مساءً':' صباحًا')};
+    }
+  }
+  document.querySelectorAll('[data-omri-released]').forEach(function(el){
+    var p = cairoParts(C.released);
+    if (!p) { el.textContent=''; el.removeAttribute('datetime'); return; }
+    el.textContent = 'تاريخ رفع النسخة: ' + p.date + ' — ' + p.time;
+    el.setAttribute('datetime', C.released);
+  });
+  function applyCards(){
+    var mode = C.cards === 'new' ? 'new' : 'pub';
+    document.querySelectorAll('[data-pub]').forEach(function(el){
+      var t = el.getAttribute('data-' + mode);
+      if (t !== null) el.textContent = t;
+    });
+  }
+  window.omriCards = applyCards;
+  applyCards();
+})();
+</script>
 </body>
 </html>
